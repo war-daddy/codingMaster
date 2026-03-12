@@ -18,7 +18,7 @@ const Index = () => {
       {/* Hero */}
       <section className="container mx-auto px-6 py-16 text-center">
         <h1 className="mb-4 text-4xl font-bold tracking-tight md:text-5xl">
-          <span className="text-foreground">Sharpen your </span>
+          <span className="text-foreground">Master your </span>
           <span className="text-gradient">coding skills</span>
         </h1>
         <p className="mx-auto max-w-lg text-muted-foreground">
